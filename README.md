@@ -375,3 +375,100 @@ Everything you need to ship production-grade AI agents:
 - [Pydantic Graph](https://pydantic.dev/docs/ai/graph/graph/): typed graph control flow
 - [genai-prices](https://github.com/pydantic/genai-prices): model pricing data, kept current
 - [Monty](https://github.com/pydantic/monty): a sandboxed Python interpreter for model-written code
+
+
+---
+
+# Personal Implementation – Pydantic AI with Google Gemini
+
+Alongside exploring the Pydantic AI framework, I configured and tested a working AI agent using Google's Gemini model.
+
+This implementation demonstrates how Pydantic AI can connect to an external LLM provider and process user prompts through a Python-based agent.
+
+## Features Implemented
+
+- **Pydantic AI Setup:** Cloned and configured the Pydantic AI repository locally.
+- **Virtual Environment:** Created an isolated Python development environment.
+- **Test Model:** Created a basic agent using Pydantic AI's built-in test model.
+- **Google Gemini Integration:** Connected Pydantic AI with Google's Gemini API.
+- **Interactive AI Agent:** Implemented a command-line chatbot that accepts user prompts and generates AI responses.
+- **Environment Configuration:** Configured API key access through environment variables.
+
+## Technologies Used
+
+- Python 3.12
+- Pydantic AI
+- Google Gemini API
+- Google GenAI SDK
+- uv – Python package and environment management
+- Visual Studio Code
+
+## Project Files
+
+| File | Description |
+|---|---|
+| `first_agent.py` | Basic Pydantic AI agent using the test model. |
+| `gemini_agent.py` | Interactive AI agent integrated with Google Gemini. |
+
+## Installation and Setup
+
+**1. Clone the repository**
+
+```bash
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+cd pydantic-ai
+```
+
+**2. Install dependencies**
+
+```bash
+uv sync --extra examples
+```
+
+**3. Install Google GenAI SDK**
+
+```bash
+uv pip install google-genai
+```
+
+**4. Configure Google Gemini API key**
+
+Get an API key from [Google AI Studio](https://aistudio.google.com/apikey).
+
+For Windows Command Prompt:
+
+```cmd
+set GOOGLE_API_KEY=YOUR_GOOGLE_API_KEY
+```
+
+Keep your API key private. Never commit it to GitHub.
+
+## Run the Agents
+
+Run the basic test agent:
+
+```bash
+uv run python first_agent.py
+```
+
+Run the Gemini-powered interactive agent:
+
+```bash
+uv run python gemini_agent.py
+```
+
+Enter your questions in the terminal and receive responses from Google Gemini.
+
+Type `exit` or `quit` to close the interactive session.
+
+## Learning Outcomes
+
+Through this implementation, I explored:
+
+- AI agent creation using Pydantic AI.
+- Connecting an LLM provider to a Python application.
+- API key and environment variable configuration.
+- Running interactive AI applications.
+- Understanding the foundation of tool-enabled AI agents.
+
+**Note:** This repository contains the Pydantic AI open-source framework along with my personal setup and implementation examples. The original framework is maintained by the [Pydantic team](https://github.com/pydantic/pydantic-ai).
